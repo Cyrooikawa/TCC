@@ -1,4 +1,0 @@
-{
-  "buildCommand": "python3 scripts/build.py",
-  "outputDirectory": "public"
-}
